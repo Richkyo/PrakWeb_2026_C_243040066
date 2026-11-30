@@ -1,0 +1,81 @@
+// data/anime.js
+export const daftarAnime = [
+  {
+    id: 'frieren-beyond-journeys-end',
+    judul: "Frieren: Beyond Journey's End",
+    studio: 'Madhouse',
+    genre: 'Fantasy',
+    tahun: 2023,
+    episode: 28,
+    rating: '9.3',
+    status: 'Tamat',
+    gambar: '/anime/frieren.jpeg',
+    sinopsis:
+      'Setelah mengalahkan Raja Iblis bersama kelompok pahlawannya, penyihir elf Frieren memulai perjalanan baru untuk memahami makna kehidupan manusia dan waktu.',
+  },
+  {
+    id: 'attack-on-titan',
+    judul: 'Attack on Titan',
+    studio: 'MAPPA / Wit Studio',
+    genre: 'Action',
+    tahun: 2013,
+    episode: 89,
+    rating: '9.1',
+    status: 'Tamat',
+    gambar: '/anime/aot.jpg',
+    sinopsis:
+      'Umat manusia bertahan hidup di balik tiga tembok raksasa dari ancaman Titan pemakan manusia, hingga sebuah serangan menghancurkan kedamaian mereka.',
+  },
+  {
+    id: 'haikyuu',
+    judul: 'Haikyuu!!',
+    studio: 'Production I.G',
+    genre: 'Sports',
+    tahun: 2014,
+    episode: 85,
+    rating: '8.9',
+    status: 'Tamat',
+    gambar: '/anime/haikyu.jpg',
+    sinopsis:
+      'Shoyo Hinata yang bertubuh pendek bertekad menjadi pemain voli hebat dan bergabung dengan tim SMA Karasuno bersama rivalnya, Tobio Kageyama.',
+  },
+  {
+    id: 'steins-gate',
+    judul: 'Steins;Gate',
+    studio: 'White Fox',
+    genre: 'Sci-Fi',
+    tahun: 2011,
+    episode: 24,
+    rating: '9.0',
+    status: 'Tamat',
+    gambar: '/anime/steins-gate.jpg',
+    sinopsis:
+      'Sekelompok teman di Akihabara secara tidak sengaja memodifikasi microwave menjadi alat pengirim pesan ke masa lalu yang memicu konspirasi besar.',
+  },
+  {
+    id: 'dandadan',
+    judul: 'Dandadan',
+    studio: 'Science SARU',
+    genre: 'Action',
+    tahun: 2024,
+    episode: 12,
+    rating: '8.6',
+    status: 'Ongoing',
+    gambar: '/anime/dandadan.jpg',
+    sinopsis:
+      'Dua siswa SMA dengan keyakinan bertolak belakang soal hantu dan alien terseret dalam kekacauan supranatural dan kekuatan gaib.',
+  },
+  {
+    id: 'bocchi-the-rock',
+    judul: 'Bocchi the Rock!',
+    studio: 'CloverWorks',
+    genre: 'Slice of Life',
+    tahun: 2022,
+    episode: 12,
+    rating: '8.8',
+    status: 'Tamat',
+    gambar: '/anime/bocchi.jpg',
+    sinopsis:
+      'Hitori Gotoh, gitaris pemalu dengan kecemasan sosial ekstrem, diajak bergabung ke Kessoku Band dan belajar tampil di atas panggung.',
+  },
+];
